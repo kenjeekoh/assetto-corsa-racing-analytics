@@ -179,3 +179,9 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+/Dump/
+/Master Data/
+/Session Data/
+*.[pP][bB][iI][xX]
+*.[pP][bB][iI][tT]

@@ -1,3 +1,4 @@
 @echo off
-python "C:\Users\Kenjee\Desktop\Racing\Assetto Corsa Session Analytics Dashboard\scripts\ac_json_etl.py"
+cd /d "%~dp0.."
+python "%~dp0..\src\ac_json_etl.py"
 pause

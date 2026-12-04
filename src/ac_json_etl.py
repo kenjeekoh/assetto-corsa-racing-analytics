@@ -8,9 +8,7 @@ import pandas as pd
 # ============================================================
 # CONFIG
 # ============================================================
-BASE_DASHBOARD_DIR = Path(
-    r"C:\Users\Kenjee\Desktop\Racing\Assetto Corsa Session Analytics Dashboard"
-)
+BASE_DASHBOARD_DIR = Path(__file__).resolve().parents[1]
 
 SESSION_DATA_DIR = BASE_DASHBOARD_DIR / "Session Data"
 MASTER_DATA_DIR = BASE_DASHBOARD_DIR / "Master Data"

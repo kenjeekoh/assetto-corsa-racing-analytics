@@ -1,0 +1,34 @@
+{
+  "track": "example_track",
+  "number_of_sessions": 1,
+  "players": [
+    {"name": "Example Driver", "car": "example_car", "skin": "example_skin"}
+  ],
+  "sessions": [
+    {
+      "name": "Practice",
+      "type": 1,
+      "bestLaps": [
+        {"car": 0, "lap": 0, "time": 92400}
+      ],
+      "laps": [
+        {
+          "car": 0,
+          "lap": 0,
+          "time": 92400,
+          "cuts": 0,
+          "sectors": [30000, 31000, 31400],
+          "tyre": "C3"
+        },
+        {
+          "car": 0,
+          "lap": 1,
+          "time": 91800,
+          "cuts": 1,
+          "sectors": [29800, 30900, 31100],
+          "tyre": "C3"
+        }
+      ]
+    }
+  ]
+}
